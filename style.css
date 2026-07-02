@@ -1,0 +1,16 @@
+:root{
+    --primary: #7C4EE4;
+    
+
+}
+.purplecolor{
+    color: var(--primary);
+}
+
+.mycolor{
+    border-color: #7C4EE4; 
+    color:#7C4EE4;
+}
+.mybotton{
+    background-color: #7C4EE4;
+}
